@@ -37,4 +37,8 @@ then
     do
         ln -f -s "$x" "$vscode_dir/"
     done
+
+    # obsidian has no global settings, only per-vault ones
+    mkdir -p "$HOME/Documents/vault2/.obsidian"
+    ln -f -s "$HOME/etc/obsidian/hotkeys.json" "$HOME/Documents/vault2/.obsidian/hotkeys.json"
 fi

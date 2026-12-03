@@ -23,6 +23,14 @@ keybind = super+f=unbind
 # ghostty binds these to esc:b / esc:f by default, which eats tmux M-Left/M-Right
 keybind = alt+left=unbind
 keybind = alt+right=unbind
+# tabs like tmux windows, with cmd in place of meta (cmd+1..8 are default);
+# cmd+c is tmux's prefix-c, copying is left to copy-on-select
+keybind = super+left=previous_tab
+keybind = super+right=next_tab
+keybind = super+up=scroll_page_up
+keybind = super+down=scroll_page_down
+keybind = super+9=goto_tab:9
+keybind = super+c=new_tab
 
 bell-features = no-attention
 confirm-close-surface = false
