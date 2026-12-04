@@ -51,3 +51,4 @@
 	required = true
 [annex]
 	thin = true
+	addunlocked = true
