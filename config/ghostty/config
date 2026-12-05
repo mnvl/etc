@@ -30,7 +30,6 @@ keybind = super+right=next_tab
 keybind = super+up=scroll_page_up
 keybind = super+down=scroll_page_down
 keybind = super+9=goto_tab:9
-keybind = super+c=new_tab
 
 bell-features = no-attention
 confirm-close-surface = false
